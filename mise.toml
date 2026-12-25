@@ -1,0 +1,5 @@
+[tools]
+ruby = "4"
+
+[tasks.test]
+run = "rspec **/*_spec.rb"
